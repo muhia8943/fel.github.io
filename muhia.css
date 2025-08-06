@@ -20,8 +20,7 @@ html, body {
   padding: 20px 60px;
   background-color: #ffffff;
   box-shadow: 0 2px 4px rgba(0,0,0,0.05);
-    border-bottom: 2px solid #e0e0e0; /* 👈 Add this line */
-
+  border-bottom: 2px solid #e0e0e0;
 }
 
 .navbar .logo {
@@ -47,7 +46,7 @@ html, body {
   color: #6C63FF;
 }
 
-/* Image */
+/* Hero Image */
 .image-wrapper {
   width: 175px;
   height: 175px;
@@ -64,29 +63,26 @@ html, body {
   height: 100%;
   object-fit: cover;
   display: block;
-  filter: grayscale(100%);
 }
 
-/* Bars */
-.whitebar {
+.whitebar, .blackbar {
   width: 100vw;
   height: 120px;
+}
+
+.whitebar {
   background-color: #ffffff;
 }
 
 .blackbar {
-  width: 100vw;
-  height: 120px;
   background-color: #6C63FF;
 }
 
-/* Main */
 .main-content {
-  background-color: black;
   max-height: 240px;
 }
 
-/* About Section */
+/* About */
 .about {
   width: 60vw;
 }
@@ -94,37 +90,32 @@ html, body {
 .about p {
   font-size: 1.1rem;
   line-height: 1.8;
-  color: #1A1A1A;
 }
 
-.about button {
+.download-btn {
+  display: inline-block;
   padding: 10px 20px;
   background-color: #6C63FF;
   border-radius: 20px;
-  border: none;
+  color: #ffffff;
+  text-decoration: none;
   margin-left: 20px;
   margin-top: 30px;
-  color: #ffffff;
   transition: background-color 0.3s ease, color 0.3s ease;
 }
 
-.about button:hover {
+.download-btn:hover {
   background-color: #FFD166;
-  cursor: pointer;
   color: #1A1A1A;
+  cursor: pointer;
 }
 
-/* Other Content */
+
 .other-content {
   display: flex;
   gap: 100px;
   padding: 15px;
-  justify-content:space-around;
-}
-
-.other-content p {
-  font-size: 1.1rem;
-  line-height: 1.8;
+  justify-content: space-around;
 }
 
 .pod {
@@ -140,35 +131,34 @@ html, body {
   border-radius: 10px;
   color: #6C63FF;
   font-weight: 600;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
   text-align: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
 }
 
 .pod > div:hover p {
   background-color: #6C63FF;
   color: #ffffff;
-  transition: 0.3s ease-in-out;
 }
 
-/* Name Titles */
-.fel {
+.fel, .kinya {
   position: relative;
-  top: 40px;
-  left: 300px;
   font-style: italic;
   font-size: larger;
   font-weight: lighter;
+}
+
+.fel {
+  top: 40px;
+  left: 300px;
   color: #FFD166;
 }
 
 .kinya {
-  position: relative;
   left: 800px;
-  font-style: italic;
-  font-size: larger;
-  font-weight: lighter;
   color: #ffffff;
 }
+
+/* My Works */
 .my-works {
   padding: 40px 60px;
   background-color: #ffffff;
@@ -178,7 +168,6 @@ html, body {
 
 .my-works h2 {
   color: #6C63FF;
-  margin-bottom: 10px;
 }
 
 .my-works p {
@@ -204,7 +193,6 @@ html, body {
 
 .audio-sample h4 {
   margin-bottom: 10px;
-  color: #1A1A1A;
 }
 
 audio {
@@ -212,131 +200,12 @@ audio {
   outline: none;
 }
 
-
-/* Responsive Design */
-@media (max-width: 768px) {
-  .navbar {
-    flex-direction: column;
-    align-items: flex-start;
-    padding: 20px;
-  }
-
-  .navbar .nav-links {
-    flex-direction: column;
-    gap: 10px;
-    margin-top: 10px;
-  }
-
-  .whitebar, .blackbar {
-    height: 100px;
-  }
-
-  .fel {
-    left: 20px;
-    top: 20px;
-    font-size: 1.2rem;
-  }
-
-  .kinya {
-    left: 20px;
-    top: 0;
-    font-size: 1.2rem;
-  }
-
-  .main-content {
-    max-height: unset;
-    padding-bottom: 50px;
-  }
-
-  .image-wrapper {
-    width: 120px;
-    height: 120px;
-    bottom: 100px;
-  }
-
-  .other-content {
-    flex-direction: column;
-    gap: 30px;
-    padding: 20px;
-  }
-
-  .about {
-    width: 100%;
-  }
-
-  .about p {
-    font-size: 1rem;
-  }
-
-  .about button {
-    display: block;
-    margin: 20px auto 0 auto;
-  }
-
-  .pod {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 15px;
-  }
-
-  .pod > div {
-    flex: 1 1 45%;
-    text-align: center;
-  }
-}
-
-@media (max-width: 480px) {
-  .navbar {
-    padding: 15px;
-  }
-
-  .navbar .logo {
-    font-size: 1.2rem;
-  }
-
-  .image-wrapper {
-    width: 100px;
-    height: 100px;
-  }
-
-  .fel, .kinya {
-    font-size: 1rem;
-  }
-
-  .about p {
-    font-size: 0.95rem;
-    line-height: 1.5;
-  }
-
-  .other-content p {
-    font-size: 0.95rem;
-  }
-}
-@media (max-width: 600px) {
-  .audio-sample {
-    width: 100%;
-  }
-
-  .my-works {
-    padding: 20px;
-  }
-}
+/* Contact */
 .contact-section {
   padding: 20px 60px;
   background-color: #6C63FF;
   color: #ffffff;
   text-align: center;
-  margin-top: 0px;
-}
-
-.contact-section h2 {
-  margin-bottom: 5px;
-}
-
-.contact-section p {
-  font-size: 1.05rem;
-  margin-bottom: 0px;
 }
 
 .contact-info p {
@@ -376,3 +245,72 @@ audio {
   color: #6C63FF;
 }
 
+/* Responsive */
+@media (max-width: 768px) {
+  .navbar {
+    flex-wrap: wrap;
+    padding: 10px 20px;
+  }
+
+  .navbar .logo {
+    font-size: 1.2rem;
+  }
+
+  .navbar .nav-links {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 0;
+  }
+
+  .navbar .nav-links li a {
+    font-size: 0.95rem;
+  }
+
+  .image-wrapper {
+    width: 120px;
+    height: 120px;
+    bottom: 170px;
+  }
+
+  .other-content {
+    flex-direction: column;
+    gap: 30px;
+    padding: 20px;
+  }
+
+  .about {
+    width: 100%;
+  }
+
+  .about p, .other-content p {
+    font-size: 1rem;
+  }
+
+  .about button {
+    margin: 20px auto 0 auto;
+  }
+}
+
+@media (max-width: 600px) {
+  .audio-sample {
+    width: 100%;
+  }
+
+  .my-works {
+    padding: 20px;
+  }
+}
+@media (max-width: 768px) {
+  .fel h1,
+  .kinya h1 {
+    font-size: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .fel h1,
+  .kinya h1 {
+    font-size: 1.2rem;
+  }
+}
